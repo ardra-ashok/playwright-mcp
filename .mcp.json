@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "playwright-custom": {
+      "type": "stdio",
+      "command": "/Users/aashok/.nvm/versions/node/v20.20.0/bin/playwright-mcp",
+      "args": [],
+      "tools": ["*"]
+    }
+  }
+}
