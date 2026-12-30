@@ -1,0 +1,17 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Local-only documentation
+docs/
+
+# Local browser MCP artifacts
+.playwright-mcp/
+
+# macOS metadata
+.DS_Store
